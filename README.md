@@ -4,7 +4,7 @@ I'm a Software Engineer and Full-Stack Java Developer. Currently, I'm a Master�
 
 ### 📫 How to reach me
 
-- Email: contact@walid-madad.com
+- Email: walidmadad10@gmail.com
 - LinkedIn: [Walid Madad](https://www.linkedin.com/in/walidmadad)
 
 ### 🏆 My GitHub Trophies
